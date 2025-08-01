@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora de Adição</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Calculadora</h1>
+
+<div class="input-group">
+<label for="numero1">Número 1</label>
+<input type="number" id="numero1" placeholder="Digite o primeiro número">
+</div>
+
+<div class="input-group">
+<label for="numero2">Número 2</label>
+<input type="number" id="numero2" placeholder="Digite o segundo número">
+</div>
+
+<div class="botoes">
+<button onclick="calcularSoma()">+ Soma</button>
+<button onclick="calcularSubtracao()">- Subtração</button>
+<button onclick="calcularMultiplicacao()">× Multiplicação</button>
+<button onclick="calcularDivisao()">÷ Divisão</button>
+</div>
+
+<script src="./index.js"></script>
+<div class="resultado" id="resultado"></div>
+</div>
+</body>
+</html>
